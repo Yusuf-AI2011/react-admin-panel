@@ -74,7 +74,7 @@
   border-radius: 5px;
   overflow: auto;
   display: flex;
-  justify-content: center;
+  justify-content: start;
   align-content: center;
   flex-direction: column;
 }
